@@ -1,0 +1,89 @@
+/* ======================
+   STYLE CHUNG
+====================== */
+
+body {
+    background: #f5f7fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: #2563eb !important;
+}
+
+.navbar a {
+    color: white !important;
+    font-weight: 500;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ======================
+   THẺ SÁCH
+====================== */
+
+.book-card {
+    transition: 0.25s;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e5e7eb;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.book-card img {
+    height: 240px;
+    object-fit: cover;
+}
+
+.book-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.book-meta {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Button */
+.btn-primary {
+    background: #2563eb;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* Form đẹp */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Profile */
+.profile-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Admin table */
+.admin-table {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+}
